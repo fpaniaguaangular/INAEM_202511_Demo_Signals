@@ -9,7 +9,7 @@ import { Servicio1 } from '../../services/servicio1';
 })
 export class Componente1 {
   service1 = inject(Servicio1);
-  nofunciona = this.service1.signalState();
+  nofunciona = this.service1.signalState();//Solo lo lee cuando ejecuta la sentencia
   constructor(){
 
   }

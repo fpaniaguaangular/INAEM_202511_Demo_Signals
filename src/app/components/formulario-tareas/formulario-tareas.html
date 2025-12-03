@@ -1,0 +1,6 @@
+<input type="number" placeholder="Identificador" [(ngModel)]="tarea().id">
+<input type="text" placeholder="Nombre" [(ngModel)]="tarea().nombre">
+<button>Crear</button>
+<div>
+    {{tarea() | json}}
+</div>
